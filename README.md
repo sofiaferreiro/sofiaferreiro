@@ -15,6 +15,9 @@ Data Science · Artificial Intelligence · Scientific Computing · Numerical Sim
   <a href="mailto:sofiaferbello@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+  <a href="https://github.com/sofiaferreiro/sofiaferreiro/blob/main/Sofia_Ferreiro_Bello_CV.pdf">
+    <img src="https://img.shields.io/badge/Download%20CV-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+  </a>
 </p>
 
 ---
