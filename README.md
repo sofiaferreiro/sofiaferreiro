@@ -163,30 +163,38 @@ Bachelor's Thesis in Physics — Universidade de Santiago de Compostela (2023).
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sofiaferreiro/lhcb-machine-learning)
 
-### Groundwater Flow and Contaminant Transport
 
-Master's thesis focused on mathematical modelling and numerical
-simulation of groundwater flow and contaminant transport in
-porous media.
+### [Groundwater Flow, Contaminant Transport and Saltwater Intrusion](https://github.com/sofiaferreiro/groundwater-flow-and-transport)
+
+Master's Thesis in Industrial Mathematics — Specialisation in Numerical Simulation (2026).
+
+Mathematical modelling and numerical simulation of coupled groundwater flow and solute transport in porous media.
+
+**Case Study 1 — Three-Dimensional Groundwater Contamination**
 
 - Three-dimensional contaminant transport simulations.
-- Development and validation of numerical models.
-- Comparison of MODFLOW 6 and COMSOL Multiphysics.
-- Mesh sensitivity analysis and scientific visualisation.
+- Development and comparison of numerical models.
+- Analysis of contaminant plume evolution.
+- Mesh sensitivity analysis.
 
-**Technologies:** Python, FloPy, MODFLOW 6, COMSOL, ParaView.
+**Case Study 2 — Saltwater Intrusion in Coastal Aquifers**
 
-### Saltwater Intrusion in Coastal Aquifers
+- Numerical implementation of the classical Henry benchmark.
+- Density-dependent groundwater flow.
+- Hydraulic and dispersive anisotropy.
+- Physical parameter sensitivity analysis.
 
-Numerical investigation of density-dependent groundwater flow
-and solute transport based on the Henry problem.
+**Computational Methodology**
 
-- Coupled flow and transport models.
-- Isotropic and anisotropic configurations.
-- Numerical benchmarking and model comparison.
-- Analysis of saltwater intrusion and concentration distributions.
+- Comparison of finite difference and finite element methods.
+- Cross-platform numerical assessment using MODFLOW 6 and COMSOL Multiphysics.
+- Scientific programming and computational workflows.
+- Two-dimensional and three-dimensional scientific visualisation.
 
-**Technologies:** Python, MODFLOW 6, COMSOL, PyVista, VTK.
+**Technologies:** Python, FloPy, MODFLOW 6, COMSOL Multiphysics, ParaView, PyVista, VTK.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sofiaferreiro/groundwater-flow-and-transport)
+
 
 ### Scientific Computing and FEM Integration
 
