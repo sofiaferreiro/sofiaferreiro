@@ -149,18 +149,19 @@ industry, healthcare and environmental science.
 
 ## Selected Academic and Research Projects
 
-### Machine Learning for Particle Physics
+### [Machine Learning for Radiative B Meson Decays — LHCb, CERN](https://github.com/sofiaferreiro/lhcb-machine-learning)
 
-Bachelor's thesis focused on the characterisation of radiative
-B meson decays using Run 2 data from the LHCb experiment at CERN.
+Bachelor's Thesis in Physics — Universidade de Santiago de Compostela (2023).
 
-- Processing of more than 77 million experimental events.
-- Development of classification models using XGBoost.
-- Statistical analysis and feature selection.
+- Processing and analysis of over 77 million experimental events.
+- Supervised machine learning using XGBoost and scikit-learn.
 - ROC-AUC of 0.95.
-- Estimated background reduction of approximately 76%.
+- Estimated background yield reduction of 76.3%.
+- Statistical modelling, feature selection and classification threshold optimization.
 
-**Technologies:** Python, ROOT, XGBoost, scikit-learn.
+**Technologies:** Python, ROOT, PyROOT, XGBoost, scikit-learn.
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sofiaferreiro/lhcb-machine-learning)
 
 ### Groundwater Flow and Contaminant Transport
 
