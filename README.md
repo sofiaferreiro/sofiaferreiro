@@ -127,6 +127,22 @@ industry, healthcare and environmental science.
 - Numerical model comparison and validation.
 - Processing and visualisation of multidimensional data.
 - Research on contaminant transport in porous media.
+  
+### Scientific Seminar — Coupled Flow and Transport Models in Aquifers
+
+**CITMAga | Universidade da Coruña | September 2026**
+
+Scientific presentation on mathematical modelling and numerical simulation of groundwater flow, contaminant transport and saltwater intrusion, including an extended mathematical framework for multispecies reactive transport.
+
+- Coupled partial differential equations and environmental modelling.
+- Density-dependent groundwater flow and Henry benchmark.
+- Numerical simulation and model comparison.
+- Hydrological and geochemical processes.
+- Scientific communication and research dissemination.
+
+**Tools:** Python, MODFLOW 6, COMSOL Multiphysics, FloPy, ParaView and LaTeX.
+
+[View seminar repository](https://github.com/sofiaferreiro/aquifer-flow-transport-seminar)
 
 ### CITMAga
 
